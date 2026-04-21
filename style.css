@@ -1,0 +1,153 @@
+button{
+    border: none;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    padding-left: 80px;
+}
+
+.padd {
+    padding-left: 550px;
+}
+
+/***************************************************************************/
+.brief .container .left h1 {
+    font-size: 11vh;
+}
+
+.brief .container .left {
+    width: 70%;
+}
+
+.brief .container .right {
+    width: 30%;
+    height: 27vh;
+    margin-top: 30px;
+    padding: 10px;
+}
+
+.brief .container .right img {
+    width: 120px;
+    height: 130px;
+}
+
+.brief .container .right p {
+    font-size: 15px;
+}
+
+.brief .container .right p:hover {
+    text-decoration: underline;
+}
+
+.brief,
+.want_more {
+    width: 100%;
+    height: 40vh;
+    background-color: #b84d45;
+    background-image: url(../img/imgi_19_bg.png);
+    /* background: linear-gradient(rgba(174,76,69, 0.8),rgba(174,76,68, 0.9)), url(../img/imgi_19_bg.png); */
+    background-size: auto;
+    background-repeat: repeat;
+}
+
+/********************************************************************/
+.portifolios {
+    width: 100%;
+    height: 440vh;
+}
+
+.portifolios .container,
+.want_more .container {
+    width: 90%;
+    margin: auto;
+}
+
+.portifolios .container .title {
+    width: 100%;
+    height: 8vh;
+}
+
+.portifolios .container .title #t1:hover {
+    text-decoration: underline;
+}
+
+.portifolios .container .parent {
+    flex-wrap: wrap;
+}
+
+.portifolios .container .parent .portifolio {
+    width: 32%;
+    height: 400px;
+    background-color: #F5F5F5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.portifolios .container .parent .portifolio img {
+    width: 357px;
+    height: 220px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.portifolios .container .parent .portifolio:hover .lay {
+    background-color: rgba(255, 255, 255, 0.1111111);
+    opacity: 70%;
+    width: 100%;
+    height: 220px;
+    margin-bottom: 30px;
+}
+
+.portifolios .container .parent .portifolio button{
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-size: medium;
+    padding: 0px 10px;
+}
+
+#disappear{
+    background-color: white;
+    box-shadow: none;
+}
+/****************************************************************/
+.want_more .container{
+    padding: 50px 0px;
+}
+
+.want_more .container span input{
+    margin-top: 25px;
+    width: 280px;
+    height: 40px;
+}
+
+.want_more .container span button{
+    background-color: white;
+    height: 38px;
+    position: relative;
+    right: 3.9px;
+    bottom: 1px;
+}
+
+
+/****************************************************/
+.footer .container{
+    padding: 50px 0px;
+}
+
+.footer .container i{
+    font-size: xxx-large;
+}
+
+.footer .container span a{
+    text-decoration: none;
+    color: #b84d45;
+}
+
+.footer .container span a:hover{
+    text-decoration: underline;
+}
